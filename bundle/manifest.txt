@@ -1,0 +1,5 @@
+source_dir=/home/rm01/build/wheels
+archive_name=wheels.tar.gz
+split_prefix=wheels.tar.gz.part-
+split_size=95m
+created_at=2026-05-14T10:13:50Z
